@@ -80,6 +80,7 @@ Nome do arquivo: `<criativo>_<proporcao>_<duracao>_v<versao>.mp4`. Exemplo: `tel
 
 ## Repositório
 
+- O repositório é público. Tudo que entra aqui (briefing, marca, fotos do cliente, roteiro, render final) fica visível pra qualquer pessoa. Antes de salvar dado sensível do cliente (contrato, preço negociado, dado de cliente final), pergunta ao usuário.
 - `.blend`, vídeo, áudio, EXR e HDR vão por Git LFS (regras no `.gitattributes`).
 - `criativos/*/renders/` fica fora do git. Os quadros saem de novo do `.blend`.
 - Asset de terceiro (modelo, HDRI, textura, trilha, efeito) entra em `biblioteca/` ou `audio-banco/` com a licença e a origem anotadas em `biblioteca/LICENCAS.md`. Sem licença anotada, não entra em anúncio.

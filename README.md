@@ -64,6 +64,7 @@ Antes do primeiro criativo, preencher `briefing/cliente.md` e `marca/marca.md` e
 
 ## Trabalhar em equipe
 
+- O repositório é público. Contrato, preço negociado e dado de cliente final ficam fora daqui.
 - Uma pessoa por `.blend` de cada vez. Arquivo do Blender não aceita merge. Avisa no grupo antes de abrir e faz push ao terminar.
 - Versão no nome do arquivo (`cena_v01.blend`, `cena_v02.blend`) em vez de sobrescrever.
 - `renders/` não vai pro git. O arquivo final em `entrega/` vai, por LFS.
@@ -73,4 +74,4 @@ Antes do primeiro criativo, preencher `briefing/cliente.md` e `marca/marca.md` e
 
 ## Skills
 
-A lista, a origem, os números e a auditoria de segurança estão em [docs/skills.md](docs/skills.md).
+A lista, a origem, os números e a auditoria de segurança estão em [docs/skills.md](docs/skills.md). As skills seguem sob a licença dos repositórios de origem, com o texto em [docs/licencas](docs/licencas/README.md).
