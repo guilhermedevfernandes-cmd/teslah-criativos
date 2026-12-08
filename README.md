@@ -10,10 +10,10 @@ Produção e arquivo dos anúncios em vídeo do cliente de energia solar. O 3D �
 git lfs install
 ```
 
-2. Clonar:
+2. Clonar, com o GitHub CLI já logado (`gh auth login`):
 
 ```bash
-git clone git@github.com:guilhermedevfernandes-cmd/teslah-criativos.git
+gh repo clone guilhermedevfernandes-cmd/teslah-criativos
 ```
 
 3. Programas:
